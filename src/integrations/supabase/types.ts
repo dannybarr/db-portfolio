@@ -32,6 +32,7 @@ export type Database = {
           video_url: string | null
           year: number
         }
+        ComputedFields: never
         Insert: {
           category: string
           code: string
