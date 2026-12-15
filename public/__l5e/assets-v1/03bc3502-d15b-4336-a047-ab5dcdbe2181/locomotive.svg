@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="143" viewBox="0 0 356 143" shape-rendering="geometricPrecision">
+<defs><radialGradient id="wheel" cx=".5" cy=".45" r=".55"><stop offset="0" stop-color="#2c3140"/><stop offset=".8" stop-color="#171a24"/><stop offset="1" stop-color="#0e1017"/></radialGradient><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7385"/><stop offset="1" stop-color="#4a5162"/></linearGradient><linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b303d"/><stop offset="1" stop-color="#181b25"/></linearGradient><linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a6fa3"/><stop offset="0.5" stop-color="#096898"/><stop offset="1" stop-color="#063554"/></linearGradient><linearGradient id="facetLight" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b8fcf"/><stop offset="1" stop-color="#1776b3"/></linearGradient><linearGradient id="facetMid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d73ab"/><stop offset="1" stop-color="#085a8a"/></linearGradient><linearGradient id="facetDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07507e"/><stop offset="1" stop-color="#053150"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16284a"/><stop offset="1" stop-color="#0c1a33"/></linearGradient><linearGradient id="stripe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ecee"/><stop offset="1" stop-color="#d7dde2"/></linearGradient><linearGradient id="stripeShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7cfd6"/><stop offset="1" stop-color="#a9b4be"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3eee3"/><stop offset="1" stop-color="#ddd4c3"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f86"/><stop offset="1" stop-color="#1c1d4a"/></linearGradient><radialGradient id="lamp"><stop offset="0" stop-color="#fff4b0"/><stop offset=".7" stop-color="#f3c12c"/><stop offset="1" stop-color="#b8870f"/></radialGradient><clipPath id="stripeClip"><path d="M161 23 H198 L271 101 H232 Z"/></clipPath><clipPath id="bodyClip"><path d="M78 22 H341 V103 H76 Z"/></clipPath></defs>
+<!-- roof equipment -->
+<path d="M129 12 V5 Q129 2 133 2 H173 Q177 2 177 5 V12 Z" fill="#14223f"/>
+<path d="M234 12 V5 Q234 3 237 3 H258 Q261 3 261 5 V12 Z" fill="#14223f"/>
+<path d="M292 13 V11 Q292 9.5 294 9.5 H313 Q315 9.5 315 11 V13 Z" fill="#14223f"/>
+<!-- rear roof, dark navy, sloping down at the back -->
+<path d="M118 12 H328 L341 30 V33 H118 Z" fill="url(#navy)"/>
+<!-- main body -->
+<path d="M78 22 H341 V103 H76 Z" fill="url(#body)"/>
+<g clip-path="url(#bodyClip)">
+  <path d="M118 22 H341 V31 H118 Z" fill="#1f86c6"/>
+  <path d="M123 22 L200 103 H123 Z" fill="url(#facetDark)"/>
+  <path d="M219 23 H341 V31 H219 Z" fill="url(#facetLight)" opacity=".55"/>
+  <path d="M200 77 H341 V103 H222 Z" fill="url(#facetDark)" opacity=".3"/>
+  <!-- broad pale stripe with shaded lower section -->
+  <path d="M161 23 H198 L271 101 H232 Z" fill="url(#stripe)"/>
+  <path d="M198 23 H229 L217 40 Z" fill="url(#cream)"/>
+  <path d="M150 64 L230 56 L300 110 H150 Z" fill="url(#stripeShade)" clip-path="url(#stripeClip)"/>
+</g>
+<!-- cab block -->
+<path d="M43 22 H123 V103 H53 V84 H14 L21 62 L35 52 L41 44 Z" fill="url(#facetMid)"/>
+<path d="M78 43 H123 V103 H78 Z" fill="url(#facetLight)" opacity=".6"/>
+<path d="M14 84 L21 62 L44 58 L78 49 L70 84 Z" fill="url(#facetLight)"/>
+<path d="M44 58 L78 49 L78 84 L60 84 Z" fill="url(#facetDark)" opacity=".35"/>
+<!-- cab roof and cream nose slope -->
+<path d="M43 22 L48 13 Q52 7 57 7 H111 L123 22 Z" fill="url(#cream)"/>
+<path d="M21 58 L39 49 L76 43 L75 50 L37 61 L19 65 L14 84 Z" fill="url(#cream)"/>
+<circle cx="31" cy="56" r="2.6" fill="#c8b58f" stroke="#8f7b55" stroke-width=".6"/>
+<!-- windows -->
+<path d="M44 24 H80 L76 44 H39 Z" fill="url(#glass)" stroke="#0a3558" stroke-width=".8"/>
+<rect x="85" y="26" width="12" height="20" rx="2" fill="url(#glass)" stroke="#0a3558" stroke-width=".8"/>
+<rect x="100" y="26" width="11.5" height="20" rx="2" fill="url(#glass)" stroke="#0a3558" stroke-width=".8"/>
+<path d="M83 24 V100" stroke="#07507e" stroke-width=".8"/>
+<!-- engine vents: two slatted banks -->
+<rect x="241" y="33" width="27" height="23" fill="#0b4f7c"/><rect x="242.5" y="34.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="37.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="40.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="43.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="46.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="49.5" width="24" height="1.6" fill="#07304f"/><rect x="242.5" y="52.5" width="24" height="1.6" fill="#07304f"/>
+<rect x="270" y="33" width="27" height="23" fill="#0b4f7c"/><rect x="271.5" y="34.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="37.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="40.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="43.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="46.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="49.5" width="24" height="1.6" fill="#07304f"/><rect x="271.5" y="52.5" width="24" height="1.6" fill="#07304f"/>
+<!-- dark nose face with headlights -->
+<path d="M14 84 H53 V102 H14 Z" fill="#0f1a2b"/>
+<circle cx="63" cy="14" r="5" fill="url(#lamp)"/>
+<circle cx="19" cy="91" r="3.8" fill="url(#lamp)"/>
+<circle cx="44.5" cy="91" r="3.8" fill="url(#lamp)"/>
+<!-- handrail with curved entry -->
+<path d="M76 100 Q77 88 80 86 Q83 79 88 78 H344 V103" fill="none" stroke="#e8c13c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M94 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M119 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M145 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M176 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M207 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M237 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M268 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M298 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M326 78 V103" stroke="#e8c13c" stroke-width="1.8"/><path d="M339 78 V103" stroke="#e8c13c" stroke-width="1.8"/>
+<!-- deck and chassis -->
+<path d="M10 100 H76 V106 H10 Z" fill="#242935"/>
+<path d="M75 100 H346 V106 H75 Z" fill="#efbd46"/>
+<path d="M75 104.5 H346" stroke="#c8932a" stroke-width="1"/>
+<path d="M10 106 H350 V120 H63 V128 H10 Z" fill="url(#frame)"/>
+<path d="M63 118 H346 V130 H63 Z" fill="#1d212c"/>
+<path d="M346 108 H356 V117 H346 Z" fill="#1d212c"/>
+<!-- boarding ladder -->
+<path d="M63 104 V121 M75 104 V121 M63 110 H75 M63 116 H75" stroke="#3e4454" stroke-width="1.2" fill="none"/>
+<!-- front pilot with four diagonal slots -->
+<path d="M11 109 H63 L59 135 Q58 140 52 140 H0 Z" fill="#232733"/>
+<path d="M11 109 H63 V113 H9 Z" fill="#303644"/>
+<path d="M12 118 H18 L13 132 H7 Z" fill="#0f1119"/><path d="M25 118 H31 L26 132 H20 Z" fill="#0f1119"/><path d="M38 118 H44 L39 132 H33 Z" fill="#0f1119"/><path d="M51 118 H57 L52 132 H46 Z" fill="#0f1119"/>
+<!-- bogies -->
+<circle cx="92" cy="126" r="16" fill="url(#wheel)"/><path d="M79.2 135.6 A16 16 0 0 0 104.8 135.6" fill="none" stroke="#a8683a" stroke-width="1.1" opacity=".75"/><circle cx="92" cy="126" r="11.5" fill="none" stroke="#2f3444" stroke-width="1"/><circle cx="143" cy="126" r="16" fill="url(#wheel)"/><path d="M130.2 135.6 A16 16 0 0 0 155.8 135.6" fill="none" stroke="#a8683a" stroke-width="1.1" opacity=".75"/><circle cx="143" cy="126" r="11.5" fill="none" stroke="#2f3444" stroke-width="1"/><path d="M77.6 116.08 H100 L108.8 127.92 H126.2 L135 116.08 H157.4 V121.08 H147 L135.8 134 H99.2 L88 121.08 H77.6 Z" fill="url(#steel)" stroke="#2a2f3c" stroke-width=".8" stroke-linejoin="round"/><rect x="107.9" y="115.08" width="19.2" height="11.52" fill="#454b5b" stroke="#2a2f3c" stroke-width=".7"/><path d="M107.9 119.1 H127.1" stroke="#2a2f3c" stroke-width=".7"/><path d="M107.9 123.2 H127.1" stroke="#2a2f3c" stroke-width=".7"/><rect x="85.76" y="119.76" width="12.48" height="12.48" rx="1" fill="#5d6576" stroke="#2a2f3c" stroke-width=".7"/><circle cx="92" cy="126" r="3.5" fill="#8b93a4"/><rect x="136.76" y="119.76" width="12.48" height="12.48" rx="1" fill="#5d6576" stroke="#2a2f3c" stroke-width=".7"/><circle cx="143" cy="126" r="3.5" fill="#8b93a4"/>
+<circle cx="256" cy="126" r="16" fill="url(#wheel)"/><path d="M243.2 135.6 A16 16 0 0 0 268.8 135.6" fill="none" stroke="#a8683a" stroke-width="1.1" opacity=".75"/><circle cx="256" cy="126" r="11.5" fill="none" stroke="#2f3444" stroke-width="1"/><circle cx="308" cy="126" r="16" fill="url(#wheel)"/><path d="M295.2 135.6 A16 16 0 0 0 320.8 135.6" fill="none" stroke="#a8683a" stroke-width="1.1" opacity=".75"/><circle cx="308" cy="126" r="11.5" fill="none" stroke="#2f3444" stroke-width="1"/><path d="M241.6 116.08 H264 L272.8 127.92 H291.2 L300 116.08 H322.4 V121.08 H312 L300.8 134 H263.2 L252 121.08 H241.6 Z" fill="url(#steel)" stroke="#2a2f3c" stroke-width=".8" stroke-linejoin="round"/><rect x="272.4" y="115.08" width="19.2" height="11.52" fill="#454b5b" stroke="#2a2f3c" stroke-width=".7"/><path d="M272.4 119.1 H291.6" stroke="#2a2f3c" stroke-width=".7"/><path d="M272.4 123.2 H291.6" stroke="#2a2f3c" stroke-width=".7"/><rect x="249.76" y="119.76" width="12.48" height="12.48" rx="1" fill="#5d6576" stroke="#2a2f3c" stroke-width=".7"/><circle cx="256" cy="126" r="3.5" fill="#8b93a4"/><rect x="301.76" y="119.76" width="12.48" height="12.48" rx="1" fill="#5d6576" stroke="#2a2f3c" stroke-width=".7"/><circle cx="308" cy="126" r="3.5" fill="#8b93a4"/>
+</svg>
